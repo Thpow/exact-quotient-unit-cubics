@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this research note, please cite it.
+title: Exact-Quotient Unit Cubics
+type: software
+authors:
+  - family-names: Powell
+    given-names: Thomas
+license: MIT
