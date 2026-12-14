@@ -57,6 +57,16 @@ Reproduce with:
 python3 tools/check_cyclic_cubic_congruence.py
 ```
 
+## Common-root unit composita
+
+`theory/common-root-unit-compositum.md` gives a primitive-weight lemma: if
+several constant-term-one cubics share a modular root `m`, a primitive element
+whose integer weights sum to `1 mod N` retains the same root. A degree-9
+toy compositum retains `m=2` and has signature `(1,4)`, while embedding two
+unit roots. This separates the structural root/unit problems but leaves
+coefficient and degree growth open. Reproduce with
+`gp -q tools/check_common_root_unit_compositum.gp`.
+
 ## Status
 
 This is a universal congruence construction plus an exact atom algebra mechanism. It is not a faster factoring algorithm. Toy experiments inform the obstruction but do not establish asymptotic supply.
