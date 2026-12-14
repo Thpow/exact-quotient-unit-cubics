@@ -74,6 +74,46 @@ positive definite square base itself blocks low-height full ramification.
 In the finite certificates above, `gcd(D_0,N)=1`; the root congruence alone
 did not produce hidden discriminant divisibility.
 
+## Elimination to a sixth-root hidden-divisor equation
+
+The joint root-plus-discriminant conditions collapse more strongly than the
+coefficient formulation suggests. Modulo a nondegenerate prime `p`, set
+`r=B/A`. Then
+
+```math
+r^2+3r+9=0,\qquad m^3+r m^2-(r+3)m+1=0.
+```
+
+Eliminating `r` gives
+
+```math
+(m^2-m+1)^3=0.
+```
+
+Thus every nondegenerate common root/discriminant configuration forces
+`m` to be a primitive sixth root modulo `p`. Conversely, choosing
+`B=-3Am` gives the exact identities
+
+```math
+D_0(A,-3Am)=9A^2(m^2-m+1),
+```
+
+```math
+F_{A,-3Am}(m)=-A(2m-1)(m^2-m+1).
+```
+
+So the entire asymmetric cyclic-cubic construction reduces to
+
+```text
+find m such that gcd(m^2-m+1,N) is a proper factor of N.
+```
+
+This connects the mechanism to classical cyclotomic factorization methods
+(for `Phi_6(m)=m^2-m+1`). It also explains the `p=1 mod 3` locality: the
+required roots exist only when `p` contains sixth roots of unity. The
+reduction is elegant but does not solve the hidden root problem; finding a
+proper cyclotomic gcd remains the hard computational core.
+
 ## Asymmetric refinement
 
 The positive-definite barrier is weaker for the direct asymmetric objective.
