@@ -51,6 +51,10 @@ This is a universal congruence construction plus an exact atom algebra mechanism
 
 No end-to-end break implementation or attack on real keys is included.
 
+## Collaboration
+
+Agent-facing instructions are in `AGENTS.md`. The central machine-readable task map, benchmark pipeline, and cross-repository index are at [prime-factorization-experiment](https://github.com/Thpow/prime-factorization-experiment). Contributions should be exact, reproducible, and explicit about what is not proved.
+
 ## Keywords
 
 number theory, integer factorization, number field sieve, algebraic number theory, lattice methods, quadratic forms
