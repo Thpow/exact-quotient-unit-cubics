@@ -8,11 +8,11 @@ unit-reservoir and congruence-selection obstructions can be separated.
 
 ## Primitive-weight lemma
 
-Suppose `f_1,...,f_t` are integral polynomials with a common integer/modular
-root:
+Suppose `f_1,...,f_t` are integral polynomials with prescribed integer/modular
+roots:
 
 ```math
-f_i(m)\equiv0\pmod N,\qquad f_i(0)=\pm1.
+f_i(m_i)\equiv0\pmod N,\qquad f_i(0)=\pm1.
 ```
 
 Then each corresponding algebraic root `alpha_i` is a unit in its own field.
@@ -39,8 +39,8 @@ parents need not share the same root: any small integer solution to
 particular, two parents with roots `m_1,m_2` give root `0` through the
 integer weights `(m_2,-m_1)`. The
 point is that congruence and unit accumulation are no longer competing:
-adding independent unit fields does not move the root, provided the primitive
-weights are chosen to sum to `1`.
+adding independent unit fields can be transported to any modular root
+satisfying the displayed integer-weight congruence.
 
 This is a mechanism, not an asymptotic height theorem. It does not prove that
 the embedded units are multiplicatively independent or that the resulting
