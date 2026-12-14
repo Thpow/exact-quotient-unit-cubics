@@ -21,17 +21,23 @@ primitive element
 
 ```math
 \theta=\sum_i c_i\alpha_i,\qquad c_i\in\mathbf Z,
-\qquad \sum_i c_i\equiv1\pmod N.
+\qquad \sum_i c_i m_i\equiv r\pmod N,
 ```
 
-Modulo every prime dividing `N`, each `alpha_i` maps to `m`, so
+Modulo every prime dividing `N`, each `alpha_i` maps to its prescribed
+root `m_i`, so
 
 ```math
-\theta\equiv\sum_i c_i m\equiv m\pmod N.
+\theta\equiv\sum_i c_i m_i\equiv r\pmod N.
 ```
 
 Thus, when `theta` is primitive, its minimal polynomial is a defining
-polynomial for the compositum and retains the same modular root `m`. The
+polynomial for the compositum and retains the modular root `r`. The earlier
+common-root case is simply `m_i=m` and `sum_i c_i=1`. More generally, the
+parents need not share the same root: any small integer solution to
+`sum_i c_i m_i=r mod N` transports the reservoir to root `r`. In
+particular, two parents with roots `m_1,m_2` give root `0` through the
+integer weights `(m_2,-m_1)`. The
 point is that congruence and unit accumulation are no longer competing:
 adding independent unit fields does not move the root, provided the primitive
 weights are chosen to sum to `1`.
@@ -123,6 +129,14 @@ independent unit directions in a rank-8 field. See
 `evidence/simplest-unit-compositum.json`. This is the strongest finite
 structural evidence yet that root congruence and unit accumulation can be
 decoupled.
+
+For the same two simplest-cubic parents, the root-transport weights
+`(2,-2)` produce another irreducible degree-9 totally real primitive
+polynomial whose constant coefficient is `55409873408*N`, hence whose
+modular root is `0`. This demonstrates that the reservoir can be moved to a
+different prescribed modular root without solving a new unit-field
+congruence.
+
 
 ## Consequences and obstruction
 
