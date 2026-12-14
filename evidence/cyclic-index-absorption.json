@@ -1,0 +1,42 @@
+{
+  "interpretation": "The hidden cyclotomic factor divides the square polynomial discriminant but is absorbed into field ramification in these fixtures; it need not divide the equation-order index.",
+  "rows": [
+    {
+      "A": 1,
+      "B": -15,
+      "D0": 189,
+      "Fm": -189,
+      "N": 91,
+      "field_disc": 49,
+      "gcd_phi6_N": 7,
+      "index_squared": 729,
+      "irreducible": true,
+      "m": 5,
+      "p": 7,
+      "p_divides_index_squared": false,
+      "phi6": 21,
+      "poly_disc": 35721,
+      "polynomial": "x^3 - 15*x^2 + 12*x + 1",
+      "q": 13
+    },
+    {
+      "A": 1,
+      "B": -33,
+      "D0": 999,
+      "Fm": -2331,
+      "N": 629,
+      "field_disc": 110889,
+      "gcd_phi6_N": 37,
+      "index_squared": 9,
+      "irreducible": true,
+      "m": 11,
+      "p": 37,
+      "p_divides_index_squared": false,
+      "phi6": 111,
+      "poly_disc": 998001,
+      "polynomial": "x^3 - 33*x^2 + 30*x + 1",
+      "q": 17
+    }
+  ],
+  "schema": "cyclic-index-absorption-v1"
+}

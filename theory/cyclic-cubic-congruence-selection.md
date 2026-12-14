@@ -27,10 +27,10 @@ Consequently any hidden prime dividing the positive-definite base form
 D_0(A,B)=B^2+3AB+9A^2
 ```
 
-appears to even valuation in the polynomial discriminant. For ordinary cubic
-index behavior this is exactly the kind of amplification missing from the
-first-power critical-defect family: even discriminant valuation can interact
-with Dedekind/index criteria rather than leaving only `N | disc(F)`.
+appears to even valuation in the polynomial discriminant. This is a useful
+controlled-ramification mechanism, but it is not by itself index
+amplification: the hidden prime can still be absorbed into the field
+discriminant.
 
 ## Finite nonlinear-congruence evidence
 
