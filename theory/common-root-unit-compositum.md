@@ -86,16 +86,55 @@ Both parent root units are embedded in the compositum. See
 `tools/check_common_root_unit_compositum.gp` and
 `evidence/common-root-unit-compositum.json`.
 
+## Totally real simplest-cubic strengthening
+
+The simplest-cubic congruence is affine in its parameter, so it supplies a
+stronger reservoir than generic constant-term-one cubics. For odd `N` and a
+chosen root `m` with `m^2-m` invertible modulo `N`, solve
+
+```math
+m^3+a m^2-(a+3)m+1\equiv0\pmod N
+```
+
+for `a_0`. Every translated parameter `a_t=a_0+tN` gives another simplest
+ cubic with the same modular root `m`. These polynomials have square
+ discriminant and, when irreducible, are totally real cyclic cubics with two
+ explicit unit directions each.
+
+If two such cubic fields are linearly disjoint, their intersection is `Q`.
+Their unit lattices are then independent modulo torsion: a nontrivial
+relation `u_1^r u_2^s=±1` would place `u_1^r` in the intersection and force
+it to be torsion. Thus each disjoint totally real cubic contributes two
+independent explicit unit directions.
+
+At `N=10403,m=2`, the parameter congruence gives `a_0=5200`. The translates
+`a=5200,15603,26006` give three irreducible totally real simplest cubics,
+all with `f_i(2)\equiv0 mod N`, and all pairwise composita have degree 9.
+For the first two fields, primitive weight vector `(2,-1)` produces an
+irreducible degree-9 polynomial of signature `(9,0)` satisfying
+
+```math
+h(2)=25314684574229\,N.
+```
+
+The two disjoint parent unit lattices therefore give four explicit
+independent unit directions in a rank-8 field. See
+`tools/check_simplest_unit_compositum.gp` and
+`evidence/simplest-unit-compositum.json`. This is the strongest finite
+structural evidence yet that root congruence and unit accumulation can be
+decoupled.
+
 ## Consequences and obstruction
 
 This solves the **structural compatibility** problem: one compositum can have
 a prescribed modular root and contain several explicitly known units. It does
 not solve the quantitative task:
 
-1. The toy degree-9 defining polynomial has much larger coefficients than an
-   ordinary NFS polynomial.
-2. Pairwise/triple disjointness, unit independence, and regulator growth must
-   be certified as the number of fields increases.
+1. Both toy degree-9 defining polynomials have much larger coefficients than
+   an ordinary NFS polynomial.
+2. Linear disjointness, unit-lattice independence, and regulator growth must
+   be certified as the number of fields increases; the toy data verify the
+   first two for disjoint cubic parents.
 3. Degree growth is exponential in the number of independent cubics, so the
    coefficient/height ledger may overwhelm unit-rank gains.
 4. The exact-quotient parent coefficients are currently N-scale unless a
@@ -107,5 +146,6 @@ a modular root at acceptable total cost.
 
 ## Status
 
-Positive finite construction and primitive-weight mechanism. No improved
+Positive finite construction, primitive-weight mechanism, and a totally
+real degree-9 unit-reservoir certificate. No improved
 factoring bound, no end-to-end break, and no RSA/SHA consequence.
