@@ -1,0 +1,53 @@
+{
+  "discriminant": "(B^2+3*A*B+9*A^2)^2",
+  "family": "F=A*x^3+B*x^2-(B+3*A)*x+A",
+  "rows": [
+    {
+      "A": 169,
+      "B": -3164,
+      "N": 1000036000099,
+      "discriminant_base": 8663797,
+      "discriminant_base_gcd_N": 1,
+      "discriminant_is_square": true,
+      "height_exponent": 0.291686,
+      "m": 1815,
+      "nonzero_quotient": true,
+      "primitive_coefficients": true,
+      "quotient": 1,
+      "root_congruence": true,
+      "value": 1000036000099
+    },
+    {
+      "A": -53270,
+      "B": 61349,
+      "N": 100000980001501,
+      "discriminant_base": 19498752211,
+      "discriminant_base_gcd_N": 1,
+      "discriminant_is_square": true,
+      "height_exponent": 0.341986,
+      "m": 4545,
+      "nonzero_quotient": true,
+      "primitive_coefficients": true,
+      "quotient": -50,
+      "root_congruence": true,
+      "value": -5000049000075050
+    },
+    {
+      "A": -100499,
+      "B": 32839,
+      "N": 10000004400000259,
+      "discriminant_base": 82077980947,
+      "discriminant_base_gcd_N": 1,
+      "discriminant_is_square": true,
+      "height_exponent": 0.341936,
+      "m": 295781,
+      "nonzero_quotient": true,
+      "primitive_coefficients": true,
+      "quotient": -260059,
+      "root_congruence": true,
+      "value": -2600591144259667355281
+    }
+  ],
+  "schema": "cyclic-cubic-congruence-selection-v1",
+  "scope": "Finite existence evidence only; the scan that found these coefficients was enumerative and is not a polynomial-time selection algorithm."
+}

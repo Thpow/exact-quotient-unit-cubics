@@ -36,6 +36,27 @@ Thus unit and squareness algebra are solved exactly, while height and smoothness
 
 Fixed-small-root congruence selection imposes coefficient heights comparable to classical NFS selection. Naive low-height choices do not evade that barrier. The interesting question is whether multi-root, unit-rich, or higher-degree variants change the height/smoothness tradeoff.
 
+## Cyclic-cubic congruence selection
+
+A separate scaled simplest-cubic mechanism is documented in
+`theory/cyclic-cubic-congruence-selection.md`. The family
+
+```text
+F(x)=A*x^3+B*x^2-(B+3*A)*x+A
+```
+
+has exact square discriminant `(B^2+3*A*B+9*A^2)^2`. Finite probes found
+nondegenerate modular-root certificates near the `N^(1/3)` height regime,
+but positive definiteness of the squared base prevents low-height full-`N`
+discriminant divisibility. This is an exact formulation of the remaining
+hidden-divisor problem, not a factoring algorithm.
+
+Reproduce with:
+
+```sh
+python3 tools/check_cyclic_cubic_congruence.py
+```
+
 ## Status
 
 This is a universal congruence construction plus an exact atom algebra mechanism. It is not a faster factoring algorithm. Toy experiments inform the obstruction but do not establish asymptotic supply.
